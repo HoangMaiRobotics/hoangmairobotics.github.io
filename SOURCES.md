@@ -4,8 +4,6 @@ Kiểm tra lần cuối: 05/12/2026.
 
 ## Logo và hình ảnh đang dùng trên website
 
-> Bản công khai này **chưa đăng 6 ảnh hoạt động có học sinh**: đang chờ phụ huynh/nhà trường đồng ý.
-
 Toàn bộ logo và ảnh dưới đây là **tư liệu do CLB Hoàng Mai Robotics cung cấp** (bàn giao ngày 05/12/2026). Chưa có link bài Facebook hay ngày chụp cụ thể. File gốc được lưu ngoài website, tại thư mục `HoangMaiRobotic-Originals` nằm cạnh thư mục website (không đăng lên mạng) (giữ nguyên tên file); bản dùng trên web là bản sao đổi tên, giữ nguyên tỉ lệ (ảnh gốc đã ở cỡ web, ≤1280px, khoảng 110–150 KB).
 
 | File dùng trên web | File gốc | Nội dung | Vị trí trên site | Có học sinh nhận diện được? |
@@ -13,6 +11,12 @@ Toàn bộ logo và ảnh dưới đây là **tư liệu do CLB Hoàng Mai Robot
 | `assets/img/brand/logo-clb-160.jpg`, `logo-clb-512.jpg`, `apple-touch-icon.png` | `logoCLB` (JPEG không đuôi, 1254×1254) | Logo CLB “Hoàng Mai Robotics – Create • Code • Innovate” | Header cả hai trang, ảnh chia sẻ (og:image) | Không |
 | `assets/img/brand/favicon-32.png` | `logoCLB` (cắt phần hoa và robot ở giữa) | Biểu tượng tab trình duyệt | Cả hai trang | Không |
 | `assets/img/share/og-image.jpg` (1200×630) | `w-thcs-hoang-mai-giao-duc-hanoi-22jpg-1935.jpg` | Thầy giáo giới thiệu robot cho học sinh (ảnh thuộc quyền sở hữu của người quản lý website, từng đăng trên VietNamNet) | Ảnh thumbnail khi chia sẻ link (og:image) cả hai trang | **Có**. Được chủ ảnh cho phép dùng (05/12/2026) |
+| `assets/img/clb/hoat-dong-dieu-khien-robot-sa-ban.jpg` | `825279874_122115899169438138_5773997038599493780_n.jpg` | Hai học sinh và người hướng dẫn theo dõi robot trên sa bàn | Hoạt động CLB (ảnh bìa) | **Có**. Đã được phép đăng (05/12/2026) |
+| `assets/img/clb/hoat-dong-lai-robot-theo-duong-line.jpg` | `828599247_122115899013438138_1790952485614864068_n.jpg` | Học sinh cầm tay điều khiển lái robot | Hoạt động CLB | **Có**. Đã được phép đăng (05/12/2026) |
+| `assets/img/clb/hoat-dong-ca-nhom-quan-sat-robot.jpg` | `825279565_122115899259438138_3511602233896375559_n.jpg` | Đông học sinh vây quanh sa bàn | Hoạt động CLB | **Có**. Đã được phép đăng (05/12/2026) |
+| `assets/img/clb/hoat-dong-dat-robot-xuat-phat.jpg` | `828553244_122115899151438138_7085204262156986707_n.jpg` | Học sinh đặt robot vào điểm xuất phát | Thư viện ảnh – Hoạt động CLB | **Có**. Đã được phép đăng (05/12/2026) |
+| `assets/img/clb/hoat-dong-nhom-theo-doi-robot.jpg` | `825279463_122115898995438138_4971600818043248806_n.jpg` | Năm học sinh đứng bên sa bàn | Thư viện ảnh – Hoạt động CLB | **Có**. Đã được phép đăng (05/12/2026) |
+| `assets/img/clb/hoc-tap-phong-may-tinh.jpg` | `816523375_122114031579438138_8096450041844219016_n.jpg` | Học sinh học trong phòng máy tính | Thư viện ảnh – Học tập trong giờ | **Có**. Đã được phép đăng (05/12/2026) |
 
 ## File gốc không dùng (đã chuyển sang thư mục Originals)
 
