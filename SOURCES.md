@@ -12,7 +12,7 @@ Toàn bộ logo và ảnh dưới đây là **tư liệu do CLB Hoàng Mai Robot
 |---|---|---|---|---|
 | `assets/img/brand/logo-clb-160.jpg`, `logo-clb-512.jpg`, `apple-touch-icon.png` | `logoCLB` (JPEG không đuôi, 1254×1254) | Logo CLB “Hoàng Mai Robotics – Create • Code • Innovate” | Header cả hai trang, ảnh chia sẻ (og:image) | Không |
 | `assets/img/brand/favicon-32.png` | `logoCLB` (cắt phần hoa và robot ở giữa) | Biểu tượng tab trình duyệt | Cả hai trang | Không |
-| `assets/img/share/og-image.jpg` (1200×630) | `w-thcs-hoang-mai-giao-duc-hanoi-22jpg-1935.jpg` | Thầy giáo giới thiệu robot cho học sinh (ảnh của thầy giáo phụ trách CLB, đã đăng trên VietNamNet) | Ảnh thumbnail khi chia sẻ link (og:image) cả hai trang | **Có**. Được chủ ảnh cho phép dùng (05/12/2026) |
+| `assets/img/share/og-image.jpg` (1200×630) | `w-thcs-hoang-mai-giao-duc-hanoi-22jpg-1935.jpg` | Thầy giáo giới thiệu robot cho học sinh (ảnh thuộc quyền sở hữu của người quản lý website, từng đăng trên VietNamNet) | Ảnh thumbnail khi chia sẻ link (og:image) cả hai trang | **Có**. Được chủ ảnh cho phép dùng (05/12/2026) |
 
 ## File gốc không dùng (đã chuyển sang thư mục Originals)
 
